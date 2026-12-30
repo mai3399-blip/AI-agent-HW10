@@ -1,11 +1,21 @@
 # Is It Urgent?
 
-AI Agents Homework 10 compares a fixed response with a model using Maple Court’s original handbook. Both experiments use only the 16 train messages.
+AI Agents Homework 10 compares three ways to handle Maple Court maintenance messages. All three experiments used the same 16 train messages. The other eight are reserved for later.
 
-[Open the GitHub notebook in Colab](https://colab.research.google.com/github/mai3399-blip/AI-agent-HW10/blob/main/is_it_urgent.ipynb)
+[Open the executed notebook in Colab](https://colab.research.google.com/github/mai3399-blip/AI-agent-HW10/blob/main/is_it_urgent.ipynb) · [Findings](findings.md) · [LangSmith EU dataset](https://eu.smith.langchain.com/o/18269d8d-da75-4ed1-8cfc-ad9d21a37216/datasets/0cf4895b-efe5-4535-9b72-1809a48686c6) (workspace access required)
 
-1. In Colab Secrets (key icon), enable notebook access for `LANGSMITH_API_KEY` and `OPENAI_API_KEY`. Keep values out of code and outputs.
-2. Run cells in order. The notebook loads both files from GitHub and checks the evaluators before connecting to LangSmith.
-3. Check the baseline scores. Confirm Genesis only once when ready to pay for 16 model requests. Check existing experiments before restarting a session.
+## Review the results
 
-For submission, save the executed notebook with outputs, add the LangSmith comparison screenshot and complete [findings](findings.md). Review outputs for sensitive data before publishing.
+Open the notebook and read the saved outputs without running cells. The last table compares every train decision. The by-hand version appends one rule about water near electricity to the original prompt. Both model runs use GPT-4o-mini with the same structured output.
+
+| Experiment | urgency_match | not_too_late |
+|---|---:|---:|
+| always-now-5862d594 | 7/16 | 16/16 |
+| genesis-b42d5216 | 10/16 | 12/16 |
+| by-hand-41ba0ab0 | 12/16 | 14/16 |
+
+## Reproduce in a fresh Colab session
+
+1. Enable notebook access to `LANGSMITH_API_KEY` for the EU workspace and `OPENAI_API_KEY` in Colab Secrets.
+2. Run cells in order. Files load directly from GitHub. The evaluator tests run before the dataset checks and free baseline.
+3. Only confirm a new experiment if you intend to pay for it. `RUN` starts Genesis and `BONUS` starts by-hand. Each makes 16 model requests. Restarting the runtime clears the in-memory duplicate protection.
