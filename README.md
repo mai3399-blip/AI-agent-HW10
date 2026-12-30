@@ -14,6 +14,12 @@ Open the notebook and read the saved outputs without running cells. The last tab
 | genesis-b42d5216 | 10/16 | 12/16 |
 | by-hand-41ba0ab0 | 12/16 | 14/16 |
 
+## LangSmith screenshot
+
+[![LangSmith EU showing all three train experiments, 16 runs each, and both evaluation scores](langsmith-experiments.png)](langsmith-experiments.png)
+
+Genesis matched 10 of 16 decisions (0.625). LangSmith displays 0.63 and the notebook displays 0.62 because they round ties differently.
+
 ## Reproduce in a fresh Colab session
 
 1. Enable notebook access to `LANGSMITH_API_KEY` for the EU workspace and `OPENAI_API_KEY` in Colab Secrets.

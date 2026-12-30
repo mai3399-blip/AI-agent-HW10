@@ -137,3 +137,7 @@ Never run or analyze holdout examples. Never expose credentials.
 
 Return a concise report with the actual bonus results, comparison, remaining mistakes, screenshot status and GitHub synchronization status.
 ```
+
+```text
+I am signed in to the correct LangSmith EU account. Please capture the genuine screenshot showing all three experiments and both evaluation scores clearly. Save it in the repository, embed it in the README, commit and push. Do not rerun any experiments or make additional model calls.
+```
