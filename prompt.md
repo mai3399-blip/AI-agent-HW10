@@ -106,3 +106,34 @@ Do not implement the bonus or finalize findings.md yet. We will review the actua
 ```text
 I already have a LangSmith API key from previous homework assignments. Please check my previous homework repositories for the LangSmith endpoint or region configuration, without accessing or exposing any API keys. If you can confidently identify the original region, configure the current notebook accordingly and continue the previous task. Do not test the credential against multiple endpoints or create a new key.
 ```
+
+```text
+Continue Homework 10 and implement the optional by-hand bonus, following the assignment PDF exactly.
+
+Preserve the existing genesis prompt, experiment results and notebook outputs. Do not rerun the two completed experiments.
+
+Create a separate by-hand prompt by appending exactly this one rule to the original genesis prompt:
+
+"If water is leaking, dripping, or present near electrical equipment, outlets, power strips, or light fixtures, classify the issue as 'now', even if the leak is small."
+
+Run the by-hand experiment on the same 16 train examples using the same model, configuration and evaluators. I authorize 16 additional paid model calls for this bonus experiment.
+
+Compare all three experiments in a clear table. Compare genesis and by-hand example by example, identifying corrected mistakes, new mistakes, unchanged mistakes and any previously correct answers that became incorrect. Report the actual results without assuming improvement.
+
+Complete findings.md in simple, natural English appropriate for a student, keeping it within one page and covering all four required sections from the PDF:
+
+- Actual experiment scores.
+- Genesis mistakes: 4 too late and 2 too early. Explain why Owen's wet power strip is the most concerning mistake.
+- All four verified unwritten rules, each written as a general rule supported by two exact short quotes from train messages.
+- A non-technical message to Ruth of 2–3 sentences explaining whether the original agent is ready for night shifts.
+
+Include a concise bonus comparison with actual results and any regressions. Keep the detailed bonus analysis in the notebook.
+
+Try to resolve the screenshot issue using the correct EU LangSmith website and the workspace associated with the successful experiments. Capture a genuine screenshot showing the experiments and both scores. Do not fabricate or recreate the screenshot. If manual login is required, tell me exactly what to do.
+
+Preserve actual executed notebook outputs, append this prompt to prompt.md, update README.md, commit and push all changes through the existing GitHub-first workflow.
+
+Never run or analyze holdout examples. Never expose credentials.
+
+Return a concise report with the actual bonus results, comparison, remaining mistakes, screenshot status and GitHub synchronization status.
+```
