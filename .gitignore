@@ -1,0 +1,11 @@
+.env*
+*.key
+*.pem
+*credentials*.json
+*secret*.json
+.deps/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
