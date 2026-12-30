@@ -102,3 +102,7 @@ Append this prompt to prompt.md.
 
 Do not implement the bonus or finalize findings.md yet. We will review the actual results together first.
 ```
+
+```text
+I already have a LangSmith API key from previous homework assignments. Please check my previous homework repositories for the LangSmith endpoint or region configuration, without accessing or exposing any API keys. If you can confidently identify the original region, configure the current notebook accordingly and continue the previous task. Do not test the credential against multiple endpoints or create a new key.
+```
