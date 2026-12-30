@@ -72,3 +72,33 @@ Return a concise summary containing:\
 5\. Any remaining blockers or manual steps.\
 \
 Do not add unnecessary features, frameworks or complexity. Keep the implementation appropriate for a student homework assignment.
+
+```text
+I have enabled notebook access for both Colab Secrets. You are authorized to run the required experiments, including the 16 paid model calls for genesis using the low-cost model.
+
+Continue autonomously using the existing GitHub-based Colab notebook.
+
+Run the notebook in order and verify the actual LangSmith dataset, splits, evaluator tests and both experiments.
+
+Run always-now first and verify the expected scores before running genesis. Run genesis only once on the 16 train examples. Never run the holdout split.
+
+If any errors occur, diagnose and fix them through the existing GitHub-first workflow. Avoid repeating successful paid calls unnecessarily.
+
+Collect and preserve all actual notebook outputs. Verify that both experiments appear correctly in LangSmith with both evaluation scores.
+
+Capture a screenshot of both experiments with their scores visible if possible.
+
+Save the executed notebook outputs back to the GitHub repository without exposing secrets.
+
+Return a concise report containing:
+- Dataset and split verification.
+- Both experiment scores, including exact counts.
+- Every genesis mistake with the message, Ruth's urgency, predicted urgency and mistake direction.
+- Total too-early and too-late mistakes.
+- Which unwritten rules the agent appears to have missed.
+- Screenshot and GitHub synchronization status.
+
+Append this prompt to prompt.md.
+
+Do not implement the bonus or finalize findings.md yet. We will review the actual results together first.
+```
